@@ -211,6 +211,27 @@ h1.language {
 	background-color: #eee;
 }
 
+@media (max-width: 28rem) {
+	.languages {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 1rem;
+		padding: 1rem 0;
+	}
+
+	.languages li {
+		/* Share the row until two 8rem cards and the gap no longer fit. */
+		width: clamp(8rem, 50% - 0.5rem, 10rem);
+		margin: 0;
+		padding: 0;
+	}
+
+	.languages li a {
+		width: auto;
+	}
+}
+
 .message-box {
 	border: solid 2px #dedeff;
 	color: #222222;
